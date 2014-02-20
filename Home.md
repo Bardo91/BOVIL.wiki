@@ -6,7 +6,10 @@ The library is almost cross-platform, and contains several algorithms coded by d
 
 # Summarize
 ## Core
-
+* Types:
+      * Basic Types:
+      * Colors:
+      * Color Cluster Space:
 
 ## Algorithms
 * Segmentation:
