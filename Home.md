@@ -10,4 +10,4 @@ The library is almost cross-platform, and contains several algorithms coded by d
 
 ## Algorithms
 * Segmentation:
-* * Color Clusting: This algorithm is based on simplifying the image by the approximation of every pixel color to a quite number of clusters of color.
+      * Color Clusting: This algorithm is based on simplifying the image by the approximation of every pixel color to a quite number of clusters of color.
