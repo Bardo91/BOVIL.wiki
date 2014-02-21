@@ -4,6 +4,9 @@
 BOViL (or Bardo's Open Vision Libraries) is a completely free library developed in The High-school of Engineering of Seville inside the "Group of Robotics, Vision and Control" (grvc).
 The library is almost cross-platform, and contains several algorithms coded by different interns and teachers. Most of algorithm where designed for a focused use, but can be modified for any other objective.
 
+WHY BARDO???
+Wow... That's a long story, but basically Bardo is not due to "Middle Ages Singers", it's for the character Bardo of the Tolkien's book "The hobbit". That the reason of the bow :)
+
 # Summarize
 ## Core
 * Types:
