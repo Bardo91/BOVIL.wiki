@@ -7,6 +7,9 @@ The library is almost cross-platform, and contains several algorithms coded by d
 WHY BARDO???
 Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Singers", it's for the character Bardo of the Tolkien's book "The hobbit". That the reason of the bow :)
 
+# FAQ
+[Frequenty Asked Questions](https://github.com/Bardo91/BOVIL/wiki/FAQ)
+
 # Summarize
 ## Core
 * Types:
