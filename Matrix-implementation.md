@@ -1,7 +1,8 @@
 # Matrix
 
 ### Interface
-`template <typename type_>
+`
+template <typename type_>
 		class Matrix{
 		public:		// Main interface
 			Matrix();		// Default constructor
