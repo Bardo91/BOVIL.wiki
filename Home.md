@@ -18,7 +18,7 @@ Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Sing
       * Color Cluster Space.
 * Math:
       * Geometrics.
-      * Matrix.
+      * [Matrix](https://github.com/Bardo91/BOVIL/wiki/Matrix-implementation)
 * Image:
       * ImageFile.
       * ImageFactory.
