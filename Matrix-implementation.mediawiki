@@ -1,7 +1,5 @@
-# Matrix
-
 ### Interface
-`
+
 template <typename type_>
 		class Matrix{
 		public:		// Main interface
@@ -49,4 +47,3 @@ template <typename type_>
 			type_* mPtr;
 
 		};
-`
