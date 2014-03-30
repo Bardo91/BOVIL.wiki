@@ -16,6 +16,8 @@ Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Sing
       * Basic Types.
       * Colors.
       * Color Cluster Space.
+* Comm
+      * Socket
 * Math:
       * Geometrics.
       * [Matrix](https://github.com/Bardo91/BOVIL/wiki/Matrix-implementation)
