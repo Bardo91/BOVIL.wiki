@@ -39,5 +39,5 @@ Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Sing
 * Segmentation:
       * Color Clusting: This algorithm is based on simplifying the image by the approximation of every pixel color to a quite number of clusters of color.
       * ExtendedKalmanFilter: This is a generic class for implementing an Extended Kalman Filter. The usually use of this class is to create a child class that inherite from it and only is needed to overrite the functions that update the jacobians of the system equation and observator equation.
-      * GroundTrackingEKF: This class inherite from ExtendedKalmanFilter class. Is prepared to track one target that can only translate close to the ground with the information given by one camera.
-      * StereoTrackingEKF: This class inherite from ExtendedKalmanFilter class. Is prepared to track one target with the information given by two non-parallel cameras.
+      * [GroundTrackingEKF](https://github.com/Bardo91/BOVIL/wiki/GroundTrackingEKF-class): This class inherite from ExtendedKalmanFilter class. Is prepared to track one target that can only translate close to the ground with the information given by one camera.
+      * [StereoTrackingEKF](https://github.com/Bardo91/BOVIL/wiki/StereoTrackingEKF-class): This class inherite from ExtendedKalmanFilter class. Is prepared to track one target with the information given by two non-parallel cameras.
