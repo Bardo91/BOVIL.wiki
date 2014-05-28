@@ -8,3 +8,5 @@ This picture describe the model of the camera acquisition and its parameters (fo
 
 
 That means that if your camera has another pixel's origin or another orientation of the edges, a conversion is needed.
+
+// 666 TODO:
