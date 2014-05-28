@@ -1,6 +1,6 @@
 # GroundTrackingEKF class
 
-### Camera Model
+### Camera's Model
 
 In order to use this implementation of EKF to track ground objects with a single camera, firstly you need to understand the assumptions that we take. 
 
