@@ -9,7 +9,7 @@ Here is an example o TCP server use and it's other side client.
 
 ```cpp
 #include <core/comm/Socket.h>
-#include "testSocketsServer.h"
+
 #include <iostream>
 using namespace BOViL::comm;
 int main(void){
@@ -27,7 +27,7 @@ int main(void){
 ### Client Side 
 ```cpp
 #include <core/comm/Socket.h>
-#include "testSocketClient.h"
+
 #include <iostream>
 using namespace BOViL::comm;
 int testSocketClient(std::string _ip, std::string _port){
