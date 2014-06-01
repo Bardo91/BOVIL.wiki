@@ -1,5 +1,3 @@
-# UNDERCONSTRUCTION
-
 ## Socket Factory
 Socket class has a static member to create socket classes (It is only possible to create these socket with this function due to security). These classes are completely "Ready to use", which means that can be use instantly after its creating.
 
