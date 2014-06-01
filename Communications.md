@@ -45,3 +45,37 @@ int testSocketClient(std::string _ip, std::string _port){
 If multi-threading is needed read the following section.
 
 ## ServerMultiThreadTCP
+
+In case of a server that accept multiple connection here is the example code:
+
+```cpp
+#include <core/comm/ServerMultiThreadTCP.h>
+
+#include <vector>
+#include <map>
+#include <iostream>
+int main(int _argc, char** _argv){
+	std::map<std::string, std::string> hashMap = parseArgs(_argc, _argv);
+
+	BOViL::comm::ServerMultiThreadTCP server(hashMap["PORT"]);
+
+	bool run = true;
+
+	while(run){
+		int noConn = server.requestNoConnections();
+		for(int i = 0 ; i < noConn ; i++){
+			std::vector<std::string> msgs;
+			if(server.readMsgsFrom(msgs, i)){
+				for(unsigned int j = 0 ; j < msgs.size() ; j++){
+					std::cout << "Data from thread " << i << ": " << msgs[j] << std::endl;
+				}
+			}
+		}
+
+	}
+	system("PAUSE");
+	return 0;
+}
+```
+
+Clients are the same
