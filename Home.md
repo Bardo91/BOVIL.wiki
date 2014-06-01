@@ -16,29 +16,9 @@ Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Sing
 
 # Summarize
 ## Core
-* Basic Types:
-      * Basic Types.
-      * Colors.
-      * Color Cluster Space.
-* Comm
-      * Socket
-      * SocketTCP
-      * SocketUDP
-      * ClientSocketTCP
-      * ServerSocketTCP
-      * ClientSocketUDP
-      * ServerSocketUDP
-      * ServerMultiThreadTCP
-      * AuxiliarServerThread
-* Math:
-      * Geometrics:
-                * Subspace
-      * [Matrix](https://github.com/Bardo91/BOVIL/wiki/Matrix-implementation)
-* Image:
-      * ImageFile.
-      * ImageFactory.
-* Time.
-
+* Math
+      * Matrix
+* Communication
 ## Algorithms
 * Segmentation:
       * Color Clusting: This algorithm is based on simplifying the image by the approximation of every pixel color to a quite number of clusters of color.
