@@ -13,12 +13,10 @@ Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Sing
 [Frequenty Asked Questions](https://github.com/Bardo91/BOVIL/wiki/FAQ)
 
 # Tutorials
-
-# Summarize
 ## Core
 * Math
       * [Matrix](https://github.com/Bardo91/BOVIL/wiki/Matrix)
-* Communication
+* [Communications](https://github.com/Bardo91/BOVIL/wiki/Communications)
 
 ## Algorithms
 * Segmentation:
