@@ -1,5 +1,5 @@
 ## Socket Factory
-Socket class has a static member to create socket classes (It is only possible to create these socket with this function due to security). These classes are completely "Ready to use", which means that can be use instantly after its creating.
+Socket class has a static member function to create socket classes (It is only possible to create these socket without this function due to security). These classes are completely "Ready to use", which means that can be use instantly after its creating.
 
 Here is an example of TCP server use and it's other side client.
 
