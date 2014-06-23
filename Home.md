@@ -3,7 +3,7 @@
 ![BOVIL_ICON](http://2.bp.blogspot.com/-xpVxavmEej8/UwSRI4YHoSI/AAAAAAAAADo/OabA0P8Ck-A/s1600/BOVIL.png)
 # BOViL
 ## What's BOViL?
-BOViL (or Bardo's Open Vision Library) is a completely free library developed in Seville's Faculty of Engineering inside the "Group of Robotics, Vision and Control" (grvc).
+BOViL (or Bardo's Open Vision Library) is a completely free library developed in Seville's Faculty of Engineering inside the ["Group of Robotics, Vision and Control" (grvc)](http://grvc.us.es/en/).
 The library is almost cross-platform, and contains several algorithms coded by different interns and teachers. Most of algorithm where designed for a focused use, but can be modified for any other objective.
 
 WHY BARDO???
