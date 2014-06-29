@@ -8,6 +8,6 @@ This picture describe the model of the camera acquisition and its parameters:
 
 ![Camera Model and parameters](http://imageshack.com/a/img835/1584/8amu.png)
 
-That means that if your camera has another pixel's origin or another orientation of the edges, a conversion is needed.
+That means that if your camera has another pixel's origin or another orientation of the axis, a conversion is needed.
 
 // 666 TODO
