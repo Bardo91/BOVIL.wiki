@@ -10,8 +10,8 @@ WHY BARDO???
 Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Singers", it's for the character Bardo of the Tolkien's book "The hobbit". That the reason of the bow :)
 
 # FAQ
-[Frequenty Asked Questions](https://github.com/Bardo91/BOVIL/wiki/FAQ)
-
+* [Frequenty Asked Questions](https://github.com/Bardo91/BOVIL/wiki/FAQ)
+* [OpenCL](https://github.com/Bardo91/BOVIL/wiki/OpenCL)
 # Tutorials
 * [Setting up BOViL](https://github.com/Bardo91/BOVIL/wiki/Setting-up-BOViL)
 
