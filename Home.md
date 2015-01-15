@@ -26,5 +26,7 @@ Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Sing
       * [Color Cluster Segmentation](https://github.com/Bardo91/BOVIL/wiki/Colot-Cluster-Segmentation): 
 * State estimators:
       * ExtendedKalmanFilter: This is a generic class for implementing an Extended Kalman Filter. The usually use of this class is to create a child class that inherite from it and only is needed to overrite the functions that update the jacobians of the system equation and observator equation.
+      * Particle Filter: Template to implement particle filters.
+      * Unscented KalmanFilter: Abstract class for implemented unscented kalman filters.
       * [GroundTrackingEKF](https://github.com/Bardo91/BOVIL/wiki/GroundTrackingEKF-class): This class inherite from ExtendedKalmanFilter class. Is prepared to track one target that can only translate close to the ground with the information given by one camera.
       * [StereoTrackingEKF](https://github.com/Bardo91/BOVIL/wiki/StereoTrackingEKF-class): This class inherite from ExtendedKalmanFilter class. Is prepared to track one target with the information given by two non-parallel cameras.
