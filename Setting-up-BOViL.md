@@ -1,7 +1,12 @@
 # Setting up BOViL
 
+## Dependencies
+BOViL has dependencies with:
+
+* [Eigen (linear algebra library)](http://eigen.tuxfamily.org/index.php?title=Main_Page)
+
 ## Defining path variables
-First of all in order to simplify the includes of the headers and the library we are going to the define some system variable or adding them to the PATH of the system.
+First of all in order to simplify the includes of the headers and the library we are going to the define some system variable or adding them to the PATH of the system. Define two variables `BOVIL_DIR`and `EIGEN_DIR`
 
 The first of option is to create new global system variables:
 ### Windows OS
