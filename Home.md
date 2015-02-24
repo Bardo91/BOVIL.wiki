@@ -17,9 +17,11 @@ Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Sing
 * [Setting up BOViL](https://github.com/Bardo91/BOVIL/wiki/Setting-up-BOViL)
 
 ## Core
-* Math
-      * [Matrix](https://github.com/Bardo91/BOVIL/wiki/Matrix)
 * [Communications](https://github.com/Bardo91/BOVIL/wiki/Communications)
+* Time:
+* Types:
+      * Core types:
+      * File types:
 
 ## Algorithms
 * Segmentation:
@@ -27,6 +29,7 @@ Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Sing
 * State estimators:
       * ExtendedKalmanFilter: This is a generic class for implementing an Extended Kalman Filter. The usually use of this class is to create a child class that inherite from it and only is needed to overrite the functions that update the jacobians of the system equation and observator equation.
       * Particle Filter: Template to implement particle filters.
+      * GMMEM: Gaussian Mixture Model - Expectation Maximization algorithm implementation
       * Unscented KalmanFilter: Abstract class for implemented unscented kalman filters.
       * [GroundTrackingEKF](https://github.com/Bardo91/BOVIL/wiki/GroundTrackingEKF-class): This class inherite from ExtendedKalmanFilter class. Is prepared to track one target that can only translate close to the ground with the information given by one camera.
       * [StereoTrackingEKF](https://github.com/Bardo91/BOVIL/wiki/StereoTrackingEKF-class): This class inherite from ExtendedKalmanFilter class. Is prepared to track one target with the information given by two non-parallel cameras.
