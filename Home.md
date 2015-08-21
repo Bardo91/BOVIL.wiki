@@ -16,6 +16,10 @@ Wow... That's a long story, but basically, Bardo is not due to "Middle Ages Sing
 # Tutorials
 * [Setting up BOViL](https://github.com/Bardo91/BOVIL/wiki/Setting-up-BOViL)
 
+## API
+
+http://bardo91.github.io/BOVIL/
+
 ## Core
 * [Communications](https://github.com/Bardo91/BOVIL/wiki/Communications)
 * Time:
